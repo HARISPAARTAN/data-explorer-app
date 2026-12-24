@@ -41,12 +41,12 @@ data-explorer = "data_explorer.cli:main"
 
 [dependency-groups]
 dev = [
-  "hypothesis==6.170.13",
-  "mypy==2.4.1",
-  "pandas-stubs==3.0.5.260914",
+  "hypothesis==6.177.1",
+  "mypy==2.5.0",
+  "pandas-stubs==3.1.2.261202",
   "pytest==9.2.0",
-  "ruff==0.17.3",
-  "types-openpyxl==3.1.5.20261017",
+  "ruff==0.17.8",
+  "types-openpyxl==3.1.5.20261220",
 ]
 
 [tool.hatch.build.targets.wheel]
